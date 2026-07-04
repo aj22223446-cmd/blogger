@@ -72,7 +72,7 @@ Database Name:ecomerse_db
 ### Clone the Repository
 
 bash
-git clone https://github.com/aj22223446-cmd/blogger.git
+git clone https://github.com/aj22223446-cmd/Java2_Group6_Blog
 
 ### Navigate into the Project
 
